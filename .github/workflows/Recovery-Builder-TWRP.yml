@@ -9,8 +9,8 @@ on:
         default: ''
         type: choice
         options:
-        - twrp-15
-        - twrp-12.1
+        - twrp-4.4
+        - twrp-9.0
       DEVICE_TREE:
         description: 'Custom Recovery Tree' 
         required: true
@@ -18,15 +18,15 @@ on:
       DEVICE_TREE_BRANCH:
         description: 'Custom Recovery Tree Branch' 
         required: true
-        default: 'android-12.1'
+        default: 'android-9.0'
       DEVICE_PATH:
         description: 'Specify your Device Path' 
         required: true
-        default: 'device/samsung/a05s'
+        default: 'device/samsung/sm-t113nu'
       DEVICE_NAME:
         description: 'Specify your Device Codename' 
         required: true
-        default: 'a05s'
+        default: 'sm-t113nu'
       BUILD_TARGET:
         description: 'Specify your Build Target' 
         required: true
