@@ -9,7 +9,7 @@ on:
         default: ''
         type: choice
         options:
-        - twrp-14
+        - twrp-15
         - twrp-12.1
       DEVICE_TREE:
         description: 'Custom Recovery Tree' 
